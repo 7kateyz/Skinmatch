@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://skinmatchbg.netlify.app/ -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkinMatch - Cuidados com a Pele</title>
+    <link rel="stylesheet" href="./SkinMatch - Cuidados com a Pele_files/style.css">
+    <script src="./SkinMatch - Cuidados com a Pele_files/script.js.download" defer=""></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SM</div>
+        <div class="site-name">SkinMatch</div>
+        <div class="user-menu" onclick="toggleMenu()">
+            <div class="user-icon">👤</div>
+            <div class="dropdown" id="userDropdown">
+                <button onclick="alert(&#39;Página de Login&#39;)">Login</button>
+                <button onclick="alert(&#39;Página de Registro&#39;)">Registrar</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="carousel-section">
+            <h2>Nossos Produtos em Destaque</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn btn-prev" onclick="moveCarousel(-1)">❮</button>
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="product-card">
+        <img src="./SkinMatch - Cuidados com a Pele_files/produto1.jpg" alt="Sabonete Líquido Facial" class="product-image">
+        <h3>Sabonete Líquido Facial</h3>
+        <p>R$ 45,90</p>
+        <button onclick="openModal(0)">Ver Detalhes</button>
+    </div><div class="product-card">
+        <img src="./SkinMatch - Cuidados com a Pele_files/produto2.jpg" alt="Hidratante Facial" class="product-image">
+        <h3>Hidratante Facial</h3>
+        <p>R$ 68,00</p>
+        <button onclick="openModal(1)">Ver Detalhes</button>
+    </div><div class="product-card">
+        <img src="./SkinMatch - Cuidados com a Pele_files/produto3.jpg" alt="Máscara de Argila Branca com Rosa Mosqueta" class="product-image">
+        <h3>Máscara de Argila Branca com Rosa Mosqueta</h3>
+        <p>R$ 55,50</p>
+        <button onclick="openModal(2)">Ver Detalhes</button>
+    </div><div class="product-card">
+        <img src="./SkinMatch - Cuidados com a Pele_files/produto4.jpg" alt="Água Micelar Clareadora" class="product-image">
+        <h3>Água Micelar Clareadora</h3>
+        <p>R$ 39,90</p>
+        <button onclick="openModal(3)">Ver Detalhes</button>
+    </div><div class="product-card">
+        <img src="./SkinMatch - Cuidados com a Pele_files/produto5.jpg" alt="Ácido Mandélico" class="product-image">
+        <h3>Ácido Mandélico</h3>
+        <p>R$ 89,00</p>
+        <button onclick="openModal(4)">Ver Detalhes</button>
+    </div><div class="product-card">
+        <img src="./SkinMatch - Cuidados com a Pele_files/produto6.jpg" alt="Tônico Antioleosidade" class="product-image">
+        <h3>Tônico Antioleosidade</h3>
+        <p>R$ 52,00</p>
+        <button onclick="openModal(5)">Ver Detalhes</button>
+    </div></div>
+                <button class="carousel-btn btn-next" onclick="moveCarousel(1)">❯</button>
+            </div>
+        </section>
+
+        <section class="bottom-section">
+            
+            <div class="box" id="box1">
+                <h3>Catálogo de Produtos</h3>
+                <ul class="product-list" id="productList">
+                    <li>Sabonete Líquido Facial</li><li>Hidratante Facial</li><li>Máscara de Argila Branca com Rosa Mosqueta</li><li>Água Micelar Clareadora</li><li>Ácido Mandélico</li><li>Tônico Antioleosidade</li></ul>
+            </div>
+
+            <div class="box" id="box2">
+                <h3>Descubra seu tipo de pele</h3>
+                <form class="quiz-form" id="quizForm" onsubmit="calculateSkinType(event)">
+                    <div id="quizContainer">
+                        <div class="quiz-question-block">
+        <label class="quiz-question">1. Como sua pele amanhece ao acordar?</label>
+        <select required="" name="q0">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Opaca e com leve sensação de repuxamento</option><option value="mista">Brilhante apenas na testa, nariz e queixo</option><option value="oleosa">Com muito brilho e oleosidade no rosto todo</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">2. Como são os seus poros?</label>
+        <select required="" name="q1">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Quase invisíveis, muito fechados</option><option value="mista">Visíveis apenas na região do nariz e bochechas</option><option value="oleosa">Muito dilatados e visíveis no rosto inteiro</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">3. Sua pele brilha ao longo do dia?</label>
+        <select required="" name="q2">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Raramente, costuma ficar ressecada</option><option value="mista">Sim, principalmente na famosa Zona T</option><option value="oleosa">Sim, preciso secar ou lavar o rosto frequentemente</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">4. Como você sente a pele logo após lavá-la?</label>
+        <select required="" name="q3">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Repuxando muito, precisando de hidratante urgente</option><option value="mista">Confortável, mas um pouco seca nas laterais</option><option value="oleosa">Sensação de limpeza que logo vai embora (volta a brilhar)</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">5. Você tem tendência a cravos e espinhas?</label>
+        <select required="" name="q4">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Quase nunca aparecem</option><option value="mista">Ocasionalmente, geralmente no nariz ou queixo</option><option value="oleosa">Frequentemente e em várias áreas do rosto</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">6. Como você descreveria a textura da sua pele?</label>
+        <select required="" name="q5">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Fina, às vezes descama e é um pouco áspera</option><option value="mista">Lisa na maior parte, mas irregular no centro</option><option value="oleosa">Mais espessa e com textura irregular em geral</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">7. Sua pele fica vermelha ou irritada com facilidade?</label>
+        <select required="" name="q6">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Sim, é muito sensível a clima e a vários produtos</option><option value="mista">Às vezes, dependendo do produto que utilizo</option><option value="oleosa">Raramente, é uma pele bem resistente</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">8. Como a maquiagem (base) se comporta no seu rosto?</label>
+        <select required="" name="q7">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Tende a craquelar ou marcar linhas de ressecamento</option><option value="mista">Dura bem, mas sai mais rápido no nariz e na testa</option><option value="oleosa">Derrete rápido no rosto todo se não for bem selada</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">9. Você tem sensação de repuxamento?</label>
+        <select required="" name="q8">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Frequente, especialmente em dias frios</option><option value="mista">Apenas se eu usar sabonetes muito fortes/adstringentes</option><option value="oleosa">Nunca sinto o rosto repuxar</option>
+        </select>
+    </div><div class="quiz-question-block">
+        <label class="quiz-question">10. Como sua pele costuma reagir ao protetor solar?</label>
+        <select required="" name="q9">
+            <option value="" disabled="" selected="">Escolha sua resposta...</option><option value="seca">Fica confortável, a pele absorve bem o creme</option><option value="mista">Alguns deixam a testa muito oleosa ao longo do dia</option><option value="oleosa">Fica pesada e pegajosa se o protetor não for toque seco</option>
+        </select>
+    </div></div>
+                    <button type="submit" class="btn-quiz">Descobrir Rotina</button>
+                </form>
+                <div class="quiz-result" id="quizResult"></div>
+            </div>
+
+            <div class="box" id="box3">
+                <h3>Planos de Rotina</h3>
+                
+                <div class="routine-card">
+                    <h4>Rotina Basic</h4>
+                    <p class="price">Gratuito</p>
+                    <p class="routine-desc">Dicas básicas para o dia a dia.</p>
+                    <button onclick="alert(&#39;Rotina Basic Ativada! Aproveite as dicas.&#39;)">Acessar</button>
+                </div>
+
+                <div class="routine-card">
+                    <h4>Rotina Diária</h4>
+                    <p class="price">R$ 15,50 /mês</p>
+                    <p class="routine-desc">Acompanhamento e alertas diários.</p>
+                    <button onclick="openPaymentModal(&#39;Rotina Diária&#39;, &#39;R$ 15,50&#39;)">Assinar</button>
+                </div>
+
+                <div class="routine-card">
+                    <h4>Rotina Premium</h4>
+                    <p class="price">R$ 30,00 /mês</p>
+                    <p class="routine-desc">Acesso total, contato com experts e rotina personalizada.</p>
+                    <button onclick="openPaymentModal(&#39;Rotina Premium&#39;, &#39;R$ 30,00&#39;)">Assinar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">×</span>
+            <h2 id="modal-title">Nome do Produto</h2>
+            <p class="modal-detail"><strong>O que é:</strong> <span id="modal-desc"></span></p>
+            <p class="modal-detail"><strong>Características:</strong> <span id="modal-char"></span></p>
+            <p class="modal-detail"><strong>Como usar:</strong> <span id="modal-use"></span></p>
+            <p class="modal-detail"><strong>Recomendação:</strong> <span id="modal-rec"></span></p>
+            <p class="modal-price" id="modal-price">R$ 00,00</p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="paymentModal">
+        <div class="modal-content payment-content">
+            <span class="close-modal" onclick="closePaymentModal()">×</span>
+            <h2>Checkout SkinMatch</h2>
+            <p class="payment-subtitle">Você está assinando: <strong id="plan-name"></strong> por <span id="plan-price" style="color: var(--color-1); font-weight: bold;"></span>/mês</p>
+
+            <div class="payment-tabs">
+                <button class="tab-btn active" onclick="switchPaymentTab(&#39;pix&#39;)">PIX</button>
+                <button class="tab-btn" onclick="switchPaymentTab(&#39;cartao&#39;)">Cartão de Crédito</button>
+            </div>
+
+            <div id="tab-pix" class="tab-content active">
+                <p style="text-align: center; font-size: 14px; margin-bottom: 10px;">Escaneie o QR Code ou copie o código abaixo:</p>
+                <div class="qr-code-fake"></div>
+                <input type="text" value="00020126580014br.gov.bcb.pix.skinmatch..." readonly="" class="pix-input">
+                <button type="button" class="btn-copy" onclick="alert(&#39;Código PIX copiado, diva!&#39;)">Copiar Código PIX</button>
+                <button type="button" class="btn-confirm-payment" onclick="finishPayment()">Já realizei o pagamento</button>
+            </div>
+
+            <div id="tab-cartao" class="tab-content">
+                <form onsubmit="finishPayment(event)">
+                    <input type="text" placeholder="Número do Cartão (16 dígitos)" required="" class="card-input" pattern="\d*" maxlength="16">
+                    <input type="text" placeholder="Nome impresso no cartão" required="" class="card-input">
+                    <div class="card-row">
+                        <input type="text" placeholder="Validade (MM/AA)" required="" class="card-input" maxlength="5">
+                        <input type="text" placeholder="CVV" required="" class="card-input" maxlength="3">
+                    </div>
+                    <button type="submit" class="btn-confirm-payment">Pagar Agora</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+</body></html>

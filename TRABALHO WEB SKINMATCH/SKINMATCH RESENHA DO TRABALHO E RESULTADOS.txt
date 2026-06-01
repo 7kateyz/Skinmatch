@@ -1,0 +1,7 @@
+Eu tinha começado pelo o CHATGPT tive 12 respostas, mas eu nao gostei da resposta dele e fui para o Gemini, o gemini me trouxe otimas
+respostas com apenas 8 mensagens foi otimo para mim e consegui o resultado ja ideal para o meu site, acredito que o gemini seja mais dinamico
+para fazer essa atividade e compensamais usar ele do que o chatgpt que utiliza de uma maneira mais tecnica e mais generica para fazer o site,
+as vezes dando até bug para fazer.
+
+https://skinmatchbg.netlify.app/
+
